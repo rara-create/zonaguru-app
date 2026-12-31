@@ -1,0 +1,19 @@
+{
+  "name": "ZonaGuru - Asisten Guru Kurikulum Merdeka",
+  "short_name": "ZonaGuru",
+  "description": "Asisten digital guru MTs/MA: jadwal & alarm, absensi, buku nilai, jurnal, catatan siswa, dan Asisten AI.",
+  "lang": "id",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f0f9ff",
+  "theme_color": "#0ea5e9",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
